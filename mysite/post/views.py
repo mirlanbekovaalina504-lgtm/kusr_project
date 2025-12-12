@@ -15,7 +15,7 @@ class PostListView(ListView):
 # Детальная страница поста с формой комментариев
 class PostDetailView(DetailView):
     model = Post
-    template_name = 'post/post_detail.html'
+    template_name = 'posts/post_detail.html'
     context_object_name = 'post'
 
     def get_context_data(self, **kwargs):
